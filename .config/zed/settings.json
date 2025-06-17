@@ -1,0 +1,220 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "tabs": {
+    "file_icons": true,
+    "git_status": true
+  },
+  "show_edit_predictions": false,
+  "icon_theme": "Material Icon Theme",
+  "agent": {
+    "default_model": {
+      "provider": "lmstudio",
+      "model": "qwen2.5-coder-7b-instruct"
+    },
+    "version": "2"
+  },
+  "features": {
+    "edit_prediction_provider": "zed"
+  },
+  "base_keymap": "VSCode",
+
+  "theme": {
+    "mode": "system",
+    "light": "Zedokai Darker",
+    "dark": "Zedokai Darker (Filter Spectrum)"
+  },
+  // The name of a font to use for rendering text in the editor
+  "buffer_font_family": "Zed Plex Mono",
+  // Set the buffer text's font fallbacks, this will be merged with
+  // the platform's default fallbacks.
+  "buffer_font_fallbacks": null,
+  // The OpenType features to enable for text in the editor.
+  "buffer_font_features": {
+    // Disable ligatures:
+    // "calt": false
+  },
+  // The default font size for text in the editor
+  "buffer_font_size": 16,
+  // The weight of the editor font in standard CSS units from 100 to 900.
+  "buffer_font_weight": 400,
+
+  // You can set this to ".SystemUIFont" to use the system font
+  "ui_font_family": "Zed Plex Sans",
+  // Set the UI's font fallbacks, this will be merged with the platform's
+  // default font fallbacks.
+  "ui_font_fallbacks": null,
+  // The OpenType features to enable for text in the UI
+  "ui_font_features": {
+    // Disable ligatures:
+    "calt": false
+  },
+  // The weight of the UI font in standard CSS units from 100 to 900.
+  "ui_font_weight": 400,
+  // The default font size for text in the UI
+  "ui_font_size": 16,
+  // The default font size for text in the agent panel
+  "agent_font_size": 16,
+
+  // Active pane styling settings.
+  "active_pane_modifiers": {
+    // The factor to grow the active pane by. Defaults to 1.0
+    // which gives the same size as all other panes.
+    "magnification": 1.0,
+    // Inset border size of the active pane, in pixels.
+    "border_size": 0.0,
+    // Opacity of the inactive panes. 0 means transparent, 1 means opaque.
+    // Values are clamped to the [0.0, 1.0] range.
+    "inactive_opacity": 1.0
+  },
+  // Minimap related settings
+  "minimap": {
+    // When to show the minimap in the editor.
+    // This setting can take three values:
+    // 1. Show the minimap if the editor's scrollbar is visible:
+    //    "auto"
+    // 2. Always show the minimap:
+    //    "always"
+    // 3. Never show the minimap:
+    //    "never" (default)
+    "show": "auto",
+    // How the minimap thumb border should look.
+    // This setting can take five values:
+    // "full", "left_open", "right_open", "left_only", "none"
+    "thumb_border": "left_open"
+  },
+  "terminal": {
+    "copy_on_select": true,
+    "line_height": "standard",
+    "detect_venv": {
+      "on": {
+        // Default directories to search for virtual environments, relative
+        // to the current working directory. We recommend overriding this
+        // in your project's settings, rather than globally.
+        "directories": [".env", "env", ".venv", "venv"],
+        // Can also be `csh`, `fish`, `nushell` and `power_shell`
+        "activate_script": "default"
+      }
+    },
+    // Set the terminal's font size. If this option is not included,
+    // the terminal will default to matching the buffer's font size.
+    // "font_size": 15,
+    // Set the terminal's font family. If this option is not included,
+    // the terminal will default to matching the buffer's font family.
+    "font_family": "Input Mono"
+  },
+  // Jupyter settings
+  "jupyter": {
+    "enabled": true
+    // Specify the language name as the key and the kernel name as the value.
+    // "kernel_selections": {
+    //   "python": "pyenv-py313"
+    //   //    "typescript": "deno"
+    // }
+  },
+  // Activate the python virtual environment, if one is found, in the
+  // terminal's working directory (as resolved by the working_directory
+  // setting). Set this to "off" to disable this behavior.
+  "detect_venv": {
+    "on": {
+      // Default directories to search for virtual environments, relative
+      // to the current working directory. We recommend overriding this
+      // in your project's settings, rather than globally.
+      "directories": [".pyenv", ".venv", "venv"],
+      // Can also be `csh`, `fish`, `nushell` and `power_shell`
+      "activate_script": "default"
+    }
+  },
+  "languages": {
+    "YAML": {
+      "show_edit_predictions": false,
+      "language_servers": ["codebook"]
+    },
+    "Python": {
+      "language_servers": ["pylsp", "!pyright", "ruff"],
+      "formatter": [
+        { "language_server": { "name": "ruff" } }
+        // {
+        //   "code_actions": {
+        //     "source.organizeImports.ruff": true,
+        //     "source.fixAll.ruff": true
+        //   }
+        // }
+      ]
+    }
+  },
+  "lsp": {
+    "pyright": {
+      "enable_language_server": false
+    },
+    "ruff": {
+      "initialization_options": {
+        "settings": {
+          // "lineLength": 100,
+          "exclude": [],
+          "lint": {
+            // "enable": true,
+            // "preview": true
+          },
+          "format": {
+            // "preview": true
+          }
+        }
+      }
+    },
+    //   "pylsp": {
+    //     "binary": {
+    //       "path": "/opt/homebrew/bin/pylsp" //,
+    //       // "arguments": ["exec", "pylsp"]
+    //     }
+    //   },
+    "typos": {
+      "initialization_options": {
+        // Path to your typos config file, .typos.toml by default.
+        "config": ".typos.toml",
+        // Path to your typos-lsp executable, takes $PATH into account.
+        "path": "typos-lsp",
+        // Diagnostic severity within Zed. "Error" by default, can be:
+        // "Error", "Hint", "Information", "Warning"
+        "diagnosticSeverity": "Error",
+        // Minimum logging level for the LSP, displayed in Zed's logs. "info" by default, can be:
+        // "debug", "error", "info", "off", "trace", "warn"
+        "logLevel": "info",
+        // Traces the communication between ZED and the language server. Recommended for debugging only. "off" by default, can be:
+        // "messages", "off", "verbose"
+        "trace.server": "off"
+      }
+    }
+  },
+  //   }
+  //   "omnisharp": {
+  //     "binary": {
+  //       "path": "/Users/ben/Library/Application Support/Zed/extensions/work/csharp/omnisharp-v1.39.13/OmniSharp",
+  //       "arguments": ["-lsp"]
+  //     }
+  //   }
+  "edit_predictions": {
+    // A list of globs representing files that edit predictions should be disabled for.
+    // There's a sensible default list of globs already included.
+    // Any addition to this list will be merged with the default list.
+    // Globs are matched relative to the worktree root,
+    // except when starting with a slash (/) or equivalent in Windows.
+    // "disabled_globs": ["**/.env*", "**/*.pem", "**/*.key", "**/*.cert", "**/*.crt", "**/.dev.vars", "**/secrets.yml"],
+    // When to show edit predictions previews in buffer.
+    // This setting takes two possible values:
+    // 1. Display predictions inline when there are no language server completions available.
+    //     "mode": "eager"
+    // 2. Display predictions inline only when holding a modifier key (alt by default).
+    //     "mode": "subtle"
+    "mode": "subtle",
+    // Whether edit predictions are enabled in the assistant panel.
+    // This setting has no effect if globally disabled.
+    "enabled_in_text_threads": true
+  }
+}

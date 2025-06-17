@@ -1,0 +1,39 @@
+#### Aliases
+alias ls='ls -F'
+alias l='ls -lF'
+alias ll='ls -lFArt'
+alias lrt='ls -lFrt'
+alias cp='cp -vi'
+alias mv='mv -vi'
+alias rm='rm -vi'
+alias duh='du -shc'
+alias sz='source ~/.zshrc'
+alias ps='/bin/ps -ewwo user,pid,ppid,pcpu,pmem,rss,start,etime,command'
+alias psg='ps | grep -v grep | grep -i -e "%CPU %MEM    RSS" -e'
+alias tmuxn='tmux new-session -A -s '
+alias reflog='git log -g --abbrev-commit --date=relative --pretty=oneline'
+
+# alias tmuxn-nas='ssh -t admin@dinesnap.local /opt/bin/tmux new-session -A -s '
+# alias tmuxn-jetson='ssh -tX ben@jetson-dines /usr/bin/tmux new-session -A -s '
+# alias tmuxn-dinesitude='ssh -tX ben@dinesitude /usr/bin/tmux new-session -A -s '
+# alias tmuxn-dinez800='ssh -tX ben@dinez800 /usr/bin/tmux new-session -A -s '
+# alias dinesnap-admin='tmuxn-nas admin'
+alias tmuxn-dinespro='tmuxn-remote dinespro13-mint '
+# alias dinespro-admin='tmuxn-dinespro admin '
+alias dinespro-docker='tmuxn-dinespro docker '
+
+alias ffp='ffprobe -v error -show_format -show_streams '
+
+#### Functions
+# pyglesss() { /opt/local/bin/pygmentize-3.6 -l $1 -P style=$2 $3 | less -r ;}
+# pygless() { pyglesss $1 monokai $2 ;}
+# py-pyg() { pygless python $1 ;}
+pygterm() { pygmentize -f terminal256 -l $1 $argv[2,-1];}
+alias lessn='less -rN'
+pygless() { pygterm $1 $argv[2,-1] | lessn }
+pyless() { pygterm python <$1 $argv[2,-1] | lessn }
+alias pyglexers='pygmentize -L lexers'
+alias pygstyles='pygmentize -L styles'
+tmuxn-remote() { ssh -Y -t $1 tmux new-session -A -s $2 ;}
+alias rtmuxn=tmuxn-remote
+git-grep() { git grep --line-number --heading --break $argv[2,-1] $(git branch --format="%(refname:lstrip=2)" --list ${1}) }

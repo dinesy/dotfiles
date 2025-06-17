@@ -1,0 +1,15 @@
+{
+	"account_id": "YCMZDUMTSVGKTNEDKEGJ7O5B5I",
+	"entrypoint": [
+		"gh"
+	],
+	"credentials": [
+		{
+			"plugin": "github",
+			"credential_type": "personal_access_token",
+			"usage_id": "personal_access_token",
+			"vault_id": "i3r47jpegwvkv37ck2gbb2olda",
+			"item_id": "j37n4w56qj4q3doq4po2stix7a"
+		}
+	]
+}

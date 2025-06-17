@@ -1,0 +1,15 @@
+{
+	"account_id": "YCMZDUMTSVGKTNEDKEGJ7O5B5I",
+	"entrypoint": [
+		"ngrok"
+	],
+	"credentials": [
+		{
+			"plugin": "ngrok",
+			"credential_type": "credentials",
+			"usage_id": "credentials",
+			"vault_id": "kfoe45sg675t44dt4aebrgss2i",
+			"item_id": "u24pquacsl5i6ijonpvidlyd4e"
+		}
+	]
+}

@@ -1,0 +1,4 @@
+link-mode = "symlink"
+
+[pip]
+link-mode = "symlink"
