@@ -1,26 +1,24 @@
-from pipetools import (
-    pipe,
-    X,
-    foreach,
-    foreach_do,
-    as_args,
-    count,
-    debug_print,
-    drop_first,
-    take_first,
-    select_first,
-    take_until,
-    take_until_including,
-    flatten,
-    group_by,
-    sort_by,
-    tee,
-    unless,
-    where,
-    where_not,
-    maybe,
-    xpartial,
-)
+from pipetools import pipe
+from pipetools import X
+from pipetools import foreach
+from pipetools import foreach_do
+from pipetools import as_args
+from pipetools import count
+from pipetools import debug_print
+from pipetools import drop_first
+from pipetools import take_first
+from pipetools import select_first
+from pipetools import take_until
+from pipetools import take_until_including
+from pipetools import flatten
+from pipetools import group_by
+from pipetools import sort_by
+from pipetools import tee
+from pipetools import unless
+from pipetools import where
+from pipetools import where_not
+from pipetools import maybe
+from pipetools import xpartial
 import numpy as np
 import pandas as pd
 
