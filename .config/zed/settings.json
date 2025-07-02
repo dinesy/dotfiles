@@ -7,6 +7,25 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  // An object whose keys are language names, and whose values
+  // are arrays of filenames or extensions of files that should
+  // use those languages.
+  //
+  // For example, to treat files like `foo.notjs` as JavaScript,
+  // and `Embargo.lock` as TOML:
+  //
+  // {
+  //   "JavaScript": ["notjs"],
+  //   "TOML": ["Embargo.lock"]
+  // }
+  //
+  "file_types": {
+    // "JSONC": ["**/.zed/**/*.json", "**/zed/**/*.json", "**/Zed/**/*.json", "**/.vscode/**/*.json"],
+    "Shell Script": [".env.*", "*.env", ".zsh*"],
+    // "Jinja2": []
+    "CSS": ["*.css.jinja2"],
+    "Python": ["*.ipynb"]
+  },
   "tabs": {
     "file_icons": true,
     "git_status": true
@@ -189,7 +208,8 @@
         // Traces the communication between ZED and the language server. Recommended for debugging only. "off" by default, can be:
         // "messages", "off", "verbose"
         "trace.server": "off"
-      }
+      },
+      "files.extend-exclude": ["requirements.txt"]
     }
   },
   //   }
