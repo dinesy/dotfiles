@@ -5,11 +5,17 @@
   {
     "label": "Run lazygit",
     "command": "lazygit",
-    "cwd": "$ZED_DIRNAME"
+    "cwd": "$ZED_DIRNAME",
+    "allow_concurrent_runs": true,
+    "reveal_target": "center",
+    "hide": "on_success"
   },
   {
     "label": "Run lazygit at project root",
-    "command": "lazygit -p $ZED_PROJECT_ROOT"
+    "command": "lazygit -p $ZED_PROJECT_ROOT",
+    "allow_concurrent_runs": false,
+    "reveal_target": "center",
+    "hide": "on_success"
   },
   {
     "label": "Example task",
