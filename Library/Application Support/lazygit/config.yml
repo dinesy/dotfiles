@@ -1,2 +1,4 @@
+confirmOnQuit: true
 os:
   editPreset: "zed"
+  shellFunctionsFile: "~/.zsh-aliases"
