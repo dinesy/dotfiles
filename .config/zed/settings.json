@@ -37,7 +37,6 @@
       "provider": "lmstudio",
       "model": "qwen2.5-coder-7b-instruct"
     },
-    "version": "2"
   },
   "features": {
     "edit_prediction_provider": "zed"
