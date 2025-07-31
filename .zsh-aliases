@@ -13,6 +13,7 @@ alias psg='ps | grep -v grep | grep -i -e "%CPU %MEM    RSS" -e'
 alias tmuxn='tmux new-session -A -s '
 alias reflog='git log -g --abbrev-commit --date=relative --pretty=oneline'
 alias usb-kick='sudo launchctl stop com.apple.usbd; sudo launchctl start com.apple.usbd'
+alias bt-kick='sudo pkill bluetoothd'
 alias edit=$EDITOR
 alias yadm-lg='yadm enter lazygit'
 # alias tmuxn-nas='ssh -t admin@dinesnap.local /opt/bin/tmux new-session -A -s '
