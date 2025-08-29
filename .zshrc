@@ -65,4 +65,4 @@ source $HOME/.config/op/plugins.sh
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/ben/.lmstudio/bin"
 
-. "$HOME/.langflow/uv/env"
+#. "$HOME/.langflow/uv/env"

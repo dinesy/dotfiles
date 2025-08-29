@@ -42,3 +42,4 @@ alias rtmuxn=tmuxn-remote
 git-grep() { git grep --line-number --heading --break $argv[2,-1] $(git branch --format="%(refname:lstrip=2)" --list ${1}) }
 alias ghostty-defaults='ghostty +show-config --default --docs | pygless cfg'
 alias ghostty-styles='ghostty +show-styles'
+remote-ghostty-term() { infocmp -x xterm-ghostty | ssh $1 -- tic -x - ; }
