@@ -45,3 +45,6 @@ scl = x.split(";")
 j = json.load(stdin)
 y = yaml.load(stdin)
 icsv = pd.read_csv(stdin)
+
+sq = "'"
+dq = '"'
