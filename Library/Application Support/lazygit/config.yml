@@ -2,3 +2,12 @@ confirmOnQuit: true
 os:
   editPreset: "zed"
   shellFunctionsFile: "~/.zsh-aliases"
+log:
+  showWholeGraph: true
+customCommands:
+  - key: "f"
+    command: "git difftool -g -y {{.SelectedLocalCommit.Sha}} -- {{.SelectedCommitFile.Name}}"
+    context: "commitFiles"
+    description: "Compare (difftool) with local copy"
+theme:
+  nerdFontsVersion: "3"
