@@ -217,6 +217,17 @@
       "files.extend-exclude": ["requirements.txt"]
     }
   },
+  // Whether or not to remove any trailing whitespace from lines of a buffer
+  // before saving it.
+  "remove_trailing_whitespace_on_save": false,
+  // Whether to start a new line with a comment when a previous line is a comment as well.
+  "extend_comment_on_newline": false,
+  // Removes any lines containing only whitespace at the end of the file and
+  // ensures just one newline at the end.
+  "ensure_final_newline_on_save": false,
+  // Whether or not to perform a buffer format before saving: [on, off, prettier, language_server]
+  // Keep in mind, if the autosave with delay is enabled, format_on_save will be ignored
+  "format_on_save": "off",
   //   }
   //   "omnisharp": {
   //     "binary": {
