@@ -33,9 +33,13 @@
   "show_edit_predictions": false,
   "icon_theme": "Material Icon Theme",
   "agent": {
-    "default_model": {
+    "inline_assistant_model": {
       "provider": "lmstudio",
-      "model": "qwen2.5-coder-7b-instruct"
+      "model": "qwen/qwen3-coder-30b"
+    },
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "claude-sonnet-4"
     }
   },
   "features": {
