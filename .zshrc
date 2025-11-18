@@ -29,6 +29,7 @@ zstyle ':completion:*' expand prefix suffix
 
 #### Compdef
 #% compdef _gnu_generic <command>
+compdef _gnu_generic zed
 
 #### Autoloads
 # Use a better autocomplete
