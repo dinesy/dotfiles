@@ -22,21 +22,21 @@ setopt HIST_IGNORE_DUPS
 # removes blank lines from history
 setopt HIST_REDUCE_BLANKS
 
-#### ZStyle
-# partial completion suggestions
-zstyle ':completion:*' list-suffixes
-zstyle ':completion:*' expand prefix suffix
-
-#### Compdef
-#% compdef _gnu_generic <command>
-compdef _gnu_generic zed
-
 #### Autoloads
 # Use a better autocomplete
 autoload -Uz compinit && compinit
 # use compinstall to customize it
 autoload -U select-word-style
 select-word-style bash
+
+#### Compdef
+#% compdef _gnu_generic <command>
+compdef _gnu_generic zed
+
+#### ZStyle
+# partial completion suggestions
+zstyle ':completion:*' list-suffixes
+zstyle ':completion:*' expand prefix suffix
 #### Extra help
 ## Reset shell to default settings
 #    emulate -LR zsh
