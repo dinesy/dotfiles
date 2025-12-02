@@ -82,7 +82,7 @@
   // The default font size for text in the UI
   "ui_font_size": 16,
   // The default font size for text in the agent panel
-  "agent_font_size": 16,
+  "agent_ui_font_size": 16,
 
   // Active pane styling settings.
   "active_pane_modifiers": {
@@ -113,7 +113,7 @@
   },
   "terminal": {
     "copy_on_select": true,
-    "line_height": "standard",
+    // "line_height": "standard",
     "detect_venv": {
       "on": {
         // Default directories to search for virtual environments, relative
@@ -164,12 +164,8 @@
       "language_servers": ["pylsp", "!pyright", "ruff"],
       "formatter": [
         { "language_server": { "name": "ruff" } },
-        {
-          "code_actions": {
-            "source.organizeImports.ruff": true,
-            "source.fixAll.ruff": true
-          }
-        }
+        { "code_action": "source.organizeImports.ruff" },
+        { "code_action": "source.fixAll.ruff" }
       ]
     }
   },
