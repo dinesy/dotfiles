@@ -73,6 +73,14 @@
                     },
                     "ignore": false,
                     "ignore_vendor_events": true
+                },
+                {
+                    "identifiers": {
+                        "is_keyboard": true,
+                        "product_id": 592,
+                        "vendor_id": 13364
+                    },
+                    "ignore_vendor_events": true
                 }
             ],
             "name": "Default profile",
