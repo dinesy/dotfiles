@@ -1,4 +1,4 @@
-link-mode = "symlink"
+link-mode = "clone"
 
 [pip]
-link-mode = "symlink"
+link-mode = "clone"
