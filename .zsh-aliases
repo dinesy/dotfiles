@@ -31,7 +31,7 @@ alias ffp='ffprobe -v error -show_format -show_streams '
 # pyglesss() { /opt/local/bin/pygmentize-3.6 -l $1 -P style=$2 $3 | less -r ;}
 # pygless() { pyglesss $1 monokai $2 ;}
 # py-pyg() { pygless python $1 ;}
-pygterm() { pygmentize -f terminal256 -l $1 $argv[2,-1];}
+pygterm() { pygmentize -f terminal256 -O style=monokai -l $1 $argv[2,-1];}
 alias lessn='less -rN'
 pygless() { pygterm $1 $argv[2,-1] | lessn }
 pyless() { pygterm python <$1 $argv[2,-1] | lessn }
