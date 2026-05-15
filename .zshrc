@@ -36,7 +36,7 @@ compdef _gnu_generic zed
 #### ZStyle
 # partial completion suggestions
 zstyle ':completion:*' list-suffixes
-zstyle ':completion:*' expand prefix suffix
+zstyle ':completion:*' expand suffix accept-exact-dirs
 #### Extra help
 ## Reset shell to default settings
 #    emulate -LR zsh
