@@ -12,7 +12,8 @@
   },
   {
     "label": "Run lazygit at project root",
-    "command": "lazygit -p $ZED_PROJECT_ROOT",
+    "command": "lazygit -p",
+    "args": ["$ZED_WORKTREE_ROOT"],
     "allow_concurrent_runs": false,
     "reveal_target": "center",
     "hide": "on_success"
