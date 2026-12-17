@@ -42,6 +42,9 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 shell-integration-features = no-cursor, sudo
+scrollback-limit = 20000000 
+copy-on-select = primary
+middle-click-action = primary-paste
 cursor-style = block
 #window-colorspace = display-p3
 theme = Monokai Vivid
