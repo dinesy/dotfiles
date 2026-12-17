@@ -10,6 +10,27 @@ alias duh='du -shc'
 alias sz='source ~/.zshrc'
 alias ps='/bin/ps -ewwo user,pid,ppid,pcpu,pmem,rss,start,etime,command'
 alias psg='ps | grep -v grep | grep -i -e "%CPU %MEM    RSS" -e'
+psg-sum() {
+    local unit="GB"
+    [[ "$2" == "--kb" ]] && unit="KB"
+    [[ "$2" == "--mb" ]] && unit="MB"
+    [[ "$2" == "--gb" ]] && unit="GB"
+
+    /bin/ps -ewwo user,pid,ppid,pcpu,pmem,rss,start,etime,command | \
+    grep -v grep | grep -i -e "%CPU %MEM    RSS" -e $1 | \
+    awk -v unit="$unit" '$2 ~ /^[0-9]+$/ {
+        c+=$4; m+=$5; r+=$6; num+=1
+    } END {
+        printf "# Processes: %d\n", num
+        if (unit == "GB") {
+            printf "PCPU: %.2f%%\nPMEM: %.2f%%\nRSS: %.2f GB\n", c, r/(64*1024^2)*100, r/(1024^2)
+        } else if (unit == "MB") {
+            printf "PCPU: %.2f%%\nPMEM: %.2f%%\nRSS: %.2f MB\n", c, r/(64*1024^2)*100, r/1024
+        } else {
+            printf "PCPU: %.2f%%\nPMEM: %.2f%%\nRSS: %d KB\n", c, r/(64*1024^2)*100, r
+        }
+    }'
+}
 alias tmuxn='tmux new-session -A -s '
 alias reflog='git log -g --abbrev-commit --date=relative --pretty=oneline'
 alias usb-kick='sudo launchctl stop com.apple.usbd; sudo launchctl start com.apple.usbd'
